@@ -1,3 +1,7 @@
+<p align="center">
+  <img src="assets/raiden-banner-hd.webp" width="800" alt="Raiden — Metal Gear Rising: Revengeance animated wallpaper" />
+</p>
+
 # Metal Gear Rising x64 Recompiler
 
 A Windows x64 recompilation toolkit for *Metal Gear Rising: Revengeance*. Supply your own supported PC installation and generate the x64 executable locally. The binary releases contain the toolkit, runtime and configuration profiles.
@@ -52,3 +56,8 @@ DX12 diagnostics view from a local recording dated 2026-12-14.
 ## Release status
 
 DX9 1.0 is the stable release channel and comparison baseline. DX12 0.5 is a beta. DX12 includes the verified R-02 lighting and Raiden face fixes. The Metal Gear RAY TGT-ring fix still needs an in-game check. The full campaign and DLCs remain under validation. See the [roadmap](ROADMAP.md) for the status of future graphics work.
+
+<p align="center">
+  <img src="assets/long-live-raiden.svg" width="650" alt="LONG LIVE RAIDEN" />
+</p>
+
