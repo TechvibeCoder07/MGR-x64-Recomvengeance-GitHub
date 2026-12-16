@@ -1,6 +1,6 @@
 <p align="center">
   <img src="assets/recomvengeance-title.svg" width="800" alt="Metal Gear Rising — Recomvengeance x64 Recompiler | DX9 Vanilla | DX12 Beta | Native 64-bit" /><br />
-  <img src="assets/raiden-banner-hd.webp" width="800" alt="Raiden — Metal Gear Rising: Revengeance animated wallpaper" />
+  <img src="assets/raiden-banner-hq.webp" width="800" alt="Raiden — Metal Gear Rising: Revengeance animated wallpaper" />
 </p>
 
 # Metal Gear Rising x64 Recompiler
