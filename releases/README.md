@@ -1,8 +1,8 @@
-# Alpha downloads
+# Release downloads
 
-| Edition | Package |
-| --- | --- |
-| DX9 Vanilla | [MGR-x64-Recompiler-DX9-Alpha.zip](MGR-x64-Recompiler-DX9-Alpha.zip) |
-| DX12 Alpha | [MGR-x64-Recompiler-DX12-Alpha.zip](MGR-x64-Recompiler-DX12-Alpha.zip) |
+| Edition | Channel | GitHub Release |
+| --- | --- | --- |
+| DX9 Vanilla 1.0 | Stable | [DX9 1.0](https://github.com/TechvibeCoder07/MGR-x64-Recomvengeance-GitHub/releases/tag/dx9-v1.0) |
+| DX12 0.5 Beta | Pre-release | [DX12 0.5 Beta](https://github.com/TechvibeCoder07/MGR-x64-Recomvengeance-GitHub/releases/tag/dx12-v0.5-beta) |
 
-Both archives include the dedicated GitHub Bug Report collector and the edition's runtime. Extract the complete ZIP before opening the launcher. See the [installation guide](../README.md), [reporting guide](../Bug-Reports/README.md), and [SHA-256 checksums](SHA256SUMS.txt).
+Under **Assets**, download the edition's ZIP. Extract it and run **MGR_x64_Recompiler.exe** from the extracted toolkit root. See the [installation guide](../README.md), [reporting guide](../Bug-Reports/README.md), and [SHA-256 checksums](SHA256SUMS.txt).

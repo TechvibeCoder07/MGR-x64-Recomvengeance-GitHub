@@ -1,7 +1,7 @@
 # Legal Notice, Ownership Requirement & Anti-DMCA Compliance
 
 ## 1. Zero Copyrighted Game Content Included
-This package (**MGR x64 Static Recompiler Alpha**) contains **ZERO** copyrighted game files, game binaries, assets, shaders, audio, video, extracted assembly fixtures, or machine code derived from *Metal Gear Rising: Revengeance*.
+This package (**MGR x64 Recompiler**) contains **ZERO** copyrighted game files, game binaries, assets, shaders, audio, video, extracted assembly fixtures, or machine code derived from *Metal Gear Rising: Revengeance*.
 
 All pre-compiled runtime files in `lib/` (`mgr_x64_runtime.dll`, `mgr_x64_runtime.lib`, `host_stub.obj`, `mgr_x64.res`) are compiled exclusively from our clean-room MIT-licensed C++/ASM project source code.
 
@@ -18,5 +18,5 @@ Independent, non-commercial technical preservation project. Not affiliated with 
 - **NASM 2.16.03 (`bin/nasm/nasm.exe`)** — 2-Clause BSD License (`licenses/BSD-2-Clause-NASM.txt`)
 - **LLVM LLD 23.1.6 (`bin/lld/lld-link.exe`)** — Apache License v2.0 with LLVM Exceptions (`licenses/LLVM-APACHE-2.0-LICENSE.txt`, upstream: https://github.com/llvm/llvm-project)
 
-## 5. Alpha Test Build & Bug Reports
+## 5. Releases & Bug Reports
 Provided "AS IS" without warranty. Use the bundled Bug Report tool and attach the reviewed diagnostics to a GitHub issue.

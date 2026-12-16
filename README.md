@@ -1,21 +1,23 @@
 # Metal Gear Rising x64 Recompiler
 
-An experimental Windows x64 recompilation toolkit for *Metal Gear Rising: Revengeance*. Supply your own supported PC installation and generate the x64 executable locally. The binary releases contain the toolkit, runtime and configuration profiles.
+A Windows x64 recompilation toolkit for *Metal Gear Rising: Revengeance*. Supply your own supported PC installation and generate the x64 executable locally. The binary releases contain the toolkit, runtime and configuration profiles.
 
 ## Requirements
 
 - A 64-bit Windows PC and your own installed PC copy of the game. The launcher checks the input executable against Profile 819 and looks for the required GameData files.
-- A working DirectX 9 driver for DX9 Vanilla. For DX12 Alpha, use a DirectX 12-capable GPU with a current driver. The DX12 reference test system uses an NVIDIA GeForce RTX 3080.
+- A working DirectX 9 driver for DX9 Vanilla. For DX12 0.5 Beta, use a DirectX 12-capable GPU with a current driver. The DX12 reference test system uses an NVIDIA GeForce RTX 3080.
 - A writable folder for the recompilation output. Keep a separate output folder for each edition when comparing behavior. The toolkit bundles the tools it needs, so the release does not require Visual Studio.
 
 ## Choose an edition
 
-| | DX9 Vanilla | DX12 Alpha |
+| | DX9 Vanilla 1.0 | DX12 0.5 Beta |
 | --- | --- | --- |
-| Download | `MGR-x64-Recompiler-DX9-Alpha.zip` | `MGR-x64-Recompiler-DX12-Alpha.zip` |
+| GitHub Release | [DX9 1.0](https://github.com/TechvibeCoder07/MGR-x64-Recomvengeance-GitHub/releases/tag/dx9-v1.0) | [DX12 0.5 Beta](https://github.com/TechvibeCoder07/MGR-x64-Recomvengeance-GitHub/releases/tag/dx12-v0.5-beta) |
 | Renderer | Native DX9 baseline | Native DX12 with an optional DX9 fallback |
 | Included features | Custom resolutions, borderless window, raw mouse input and free camera in normal gameplay | Shader and PSO startup precompilation, motion-vector diagnostics, and in-game NVIDIA Reflex 1 on supported hardware |
 | Best suited for | Compatibility checks and a baseline for visual comparisons | Testing lighting, shaders, motion vectors, performance and Reflex |
+
+In each release, expand **Assets** and download the ZIP for your edition. `MGR_x64_Recompiler.exe` is in the root of the extracted toolkit.
 
 See [the release files and SHA-256 checksums](releases/README.md), [the roadmap](ROADMAP.md), and [distribution terms](LEGAL_NOTICE.md).
 
@@ -47,6 +49,6 @@ Gameplay and diagnostics from a local recording dated 2026-12-14.
 
 DX12 diagnostics view from a local recording dated 2026-12-14.
 
-## Alpha status
+## Release status
 
-DX9 is the comparison baseline. DX12 includes the verified R-02 lighting and Raiden face fixes. The Metal Gear RAY TGT-ring fix still needs an in-game check. The full campaign and DLCs remain under validation. See the [roadmap](ROADMAP.md) for the status of future graphics work.
+DX9 1.0 is the stable release channel and comparison baseline. DX12 0.5 is a beta. DX12 includes the verified R-02 lighting and Raiden face fixes. The Metal Gear RAY TGT-ring fix still needs an in-game check. The full campaign and DLCs remain under validation. See the [roadmap](ROADMAP.md) for the status of future graphics work.

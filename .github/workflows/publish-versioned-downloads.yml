@@ -1,0 +1,64 @@
+name: Publish versioned downloads
+
+on:
+  push:
+    branches: [main]
+    paths:
+      - '.github/workflows/publish-versioned-downloads.yml'
+      - 'releases/MGR-x64-Recompiler-DX9-v1.0.zip'
+      - 'releases/MGR-x64-Recompiler-DX12-v0.5-beta.zip'
+
+permissions:
+  contents: write
+
+concurrency:
+  group: publish-versioned-downloads
+  cancel-in-progress: false
+
+jobs:
+  release:
+    name: Publish ${{ matrix.title }}
+    runs-on: ubuntu-latest
+    strategy:
+      fail-fast: false
+      matrix:
+        include:
+          - tag: dx9-v1.0
+            title: DX9 Vanilla 1.0
+            asset: MGR-x64-Recompiler-DX9-v1.0.zip
+            notes: DX9-v1.0-notes.md
+            prerelease: 'false'
+          - tag: dx12-v0.5-beta
+            title: DX12 0.5 Beta
+            asset: MGR-x64-Recompiler-DX12-v0.5-beta.zip
+            notes: DX12-v0.5-beta-notes.md
+            prerelease: 'true'
+    steps:
+      - uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262
+        with:
+          persist-credentials: false
+      - name: Verify and publish release
+        working-directory: releases
+        env:
+          GH_TOKEN: ${{ github.token }}
+          TAG: ${{ matrix.tag }}
+          TITLE: ${{ matrix.title }}
+          ASSET: ${{ matrix.asset }}
+          NOTES: ${{ matrix.notes }}
+          PRERELEASE: ${{ matrix.prerelease }}
+        shell: bash
+        run: |
+          sha256sum --check "${ASSET}.sha256"
+          if ! gh release view "$TAG" --json name,isDraft,assets,isPrerelease > "$RUNNER_TEMP/release.json" 2>/dev/null; then
+            flags=(--latest)
+            if [[ "$PRERELEASE" == true ]]; then
+              flags=(--prerelease --latest=false)
+            fi
+            gh release create "$TAG" "$ASSET" "${ASSET}.sha256" \
+              --target "$GITHUB_SHA" --title "$TITLE" --notes-file "$NOTES" "${flags[@]}"
+            gh release view "$TAG" --json name,isDraft,assets,isPrerelease > "$RUNNER_TEMP/release.json"
+          fi
+          jq -e --arg asset "$ASSET" --arg title "$TITLE" --argjson pre "$PRERELEASE" \
+            '.name == $title and .isDraft == false and .isPrerelease == $pre and
+             ([.assets[].name] | index($asset) != null and index($asset + ".sha256") != null)' \
+            "$RUNNER_TEMP/release.json"

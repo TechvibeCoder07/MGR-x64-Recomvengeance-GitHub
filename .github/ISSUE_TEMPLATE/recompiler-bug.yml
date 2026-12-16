@@ -1,6 +1,6 @@
 name: Recompiler or DX9 bug
 description: Report a recompilation, package, startup, or DX9 gameplay problem
-title: "[Alpha] "
+title: "[DX9 / Recompiler] "
 body:
   - type: input
     id: build
