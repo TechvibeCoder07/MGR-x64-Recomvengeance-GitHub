@@ -1,5 +1,7 @@
 # Metal Gear Rising · Recompilador x64
 
+> **Distribuição suspensa.** Os pacotes Alpha estão em revisão após um alerta de segurança sobre uma build do recompilador.
+
 **Alpha para Windows x64.** Use sua própria instalação de *Metal Gear Rising: Revengeance*. O recompilador gera a build localmente a partir da sua cópia do jogo. Os pacotes trazem a interface, o runtime e as ferramentas portáteis necessárias.
 
 ## Escolha a edição
