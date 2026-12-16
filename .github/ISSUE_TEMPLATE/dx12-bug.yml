@@ -1,49 +1,49 @@
-name: Bug na edição DX12
-description: Reporte um problema de renderização, desempenho ou inicialização no DX12
+name: DX12 graphics or performance bug
+description: Report a DX12 rendering, performance, shader, or launch issue
 title: "[DX12] "
 body:
   - type: input
     id: build
     attributes:
-      label: Pacote e build
-      description: Informe o nome do ZIP e o hash do runtime do relatório.
+      label: Release and build
+      description: Include the ZIP name and the runtime SHA-256 from the report.
     validations:
       required: true
   - type: input
     id: setup
     attributes:
-      label: Windows, GPU e driver
-      placeholder: Windows 11, RTX 3080, driver ...
+      label: Windows version, GPU and driver
+      placeholder: Windows 11, RTX 3080, driver version
     validations:
       required: true
   - type: textarea
     id: reproduce
     attributes:
-      label: Passos para reproduzir
-      description: Inclua missão, checkpoint, resolução, modo de tela, Reflex e se o cache estava frio.
+      label: Steps to reproduce
+      description: Include the mission, checkpoint, resolution, display mode, Reflex setting and whether this was the first launch.
     validations:
       required: true
   - type: textarea
     id: outcome
     attributes:
-      label: Resultado esperado e resultado observado
+      label: Expected and actual behavior
     validations:
       required: true
   - type: dropdown
     id: dx9
     attributes:
-      label: O problema também ocorre no DX9?
+      label: Does the same issue occur in DX9?
       options:
-        - Não testado
-        - Somente no DX12
-        - Também ocorre no fallback DX9
-        - Também ocorre na edição DX9 Vanilla
+        - Untested
+        - DX12 only
+        - Also occurs with DX9 fallback
+        - Also occurs in DX9 Vanilla
     validations:
       required: true
   - type: textarea
     id: diagnostics
     attributes:
-      label: Relatório da build e capturas
-      description: Anexe o ZIP revisado da pasta Bug-Reports. Inclua o vídeo ou a captura apenas se ajudar a reproduzir.
+      label: Bug Report ZIPs and relevant screenshots
+      description: Review and attach each github-attachment-N.zip created by the collector in the generated game's Bug-Reports directory.
     validations:
       required: true

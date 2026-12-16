@@ -1,12 +1,12 @@
 # Roadmap
 
-| Frente | Estado |
+| Work | Status |
 | --- | --- |
-| DX9 Vanilla | Build de referência para gameplay e comparação. Resolução, correções de HUD e câmera já tiveram validação em jogo. A verificação da campanha completa e dos DLCs segue em aberto. |
-| DX12 Alpha · F0/F1 | Backend DX12, precompilação de shaders/PSOs e Reflex 1 no menu. Iluminação da R-02 e rosto do Raiden foram confirmados em gameplay. A correção dos anéis TGT do Metal Gear RAY foi compilada e ainda precisa de validação em jogo. |
-| Diagnósticos da Alpha | Relatório para GitHub Issues com eventos da sessão, opções gráficas, identificação das builds e desempenho DX12. |
-| F2 · Base raster e vetores de movimento | Validar vetores em cenas com câmera, objetos móveis, skinning e Blade Mode. Evoluir máscara reativa, G-buffer PBR, GTAO/SSGI/SSR e DLSS SR/FSR. |
-| F3 · Ray tracing híbrido | DXR 1.1, BLAS/TLAS, DDGI, WRC, reflexos e sombras RT, NRD e Ray Reconstruction. Planejado. |
-| F4 · Modos avançados | SDF GI, ReSTIR, Path Tracing, Frame Generation e evolução para Reflex 2 após a validação dos vetores e da separação do HUD. Planejado. |
+| DX9 Vanilla | Gameplay and visual comparison baseline. Resolution, HUD and camera fixes have in-game validation. Full campaign and DLC coverage remain open. |
+| DX12 Alpha, F0–F1 | Native backend, shader and PSO precompilation, and in-game Reflex 1. The R-02 lighting and Raiden face fixes passed gameplay checks. The Metal Gear RAY TGT-ring fix was built and still needs gameplay validation. |
+| GitHub diagnostics | The local collector produces a draft issue, an inventory and attachable ZIPs covering recorded runtime and renderer telemetry. |
+| F2, raster foundation and motion vectors | Validate camera, object and skinned motion vectors and Blade Mode behavior. Continue work on the reactive mask, PBR G-buffer, GTAO/SSGI/SSR and DLSS SR/FSR. |
+| F3, hybrid ray tracing | Planned DXR 1.1, BLAS/TLAS, DDGI, WRC, ray-traced reflections and shadows, NRD and Ray Reconstruction. |
+| F4, advanced modes | Planned SDF GI, ReSTIR, Path Tracing, Frame Generation and Reflex 2 after motion-vector validation and HUD separation. |
 
-As tecnologias gráficas novas terão controles no menu de gráficos do jogo, acessível pela pausa.
+Future graphics controls are planned for the in-game graphics menu accessible from pause.

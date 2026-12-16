@@ -1,43 +1,52 @@
-# Metal Gear Rising · Recompilador x64
+# Metal Gear Rising x64 Recompiler
 
-**Alpha para Windows x64.** Use sua própria instalação de *Metal Gear Rising: Revengeance*. O recompilador gera a build localmente a partir da sua cópia do jogo. Os pacotes trazem a interface, o runtime e as ferramentas portáteis necessárias.
+An experimental Windows x64 recompilation toolkit for *Metal Gear Rising: Revengeance*. Supply your own supported PC installation and generate the x64 executable locally. The binary releases contain the toolkit, runtime and configuration profiles.
 
-## Escolha a edição
+## Requirements
+
+- A 64-bit Windows PC and your own installed PC copy of the game. The launcher checks the input executable against Profile 819 and looks for the required GameData files.
+- A working DirectX 9 driver for DX9 Vanilla. For DX12 Alpha, use a DirectX 12-capable GPU with a current driver. The DX12 reference test system uses an NVIDIA GeForce RTX 3080.
+- A writable folder for the recompilation output. Keep a separate output folder for each edition when comparing behavior. The toolkit bundles the tools it needs, so the release does not require Visual Studio.
+
+## Choose an edition
 
 | | DX9 Vanilla | DX12 Alpha |
 | --- | --- | --- |
-| Pacote | `MGR-x64-Recompiler-DX9-Alpha.zip` | `MGR-x64-Recompiler-DX12-Alpha.zip` |
-| Objetivo | Renderização DX9 e referência para comparar regressões | Renderização DX12 nativa, com fallback para DX9 |
-| Recursos | Resolução arbitrária, modo janela sem bordas, raw input e câmera livre em gameplay normal | Cache de shaders e PSOs, diagnóstico de motion vectors e NVIDIA Reflex 1 |
-| Quando testar | Compatibilidade, estabilidade e comparação visual | Rendering, stutter, shaders, PSOs, Reflex e regressões visuais |
+| Download | `MGR-x64-Recompiler-DX9-Alpha.zip` | `MGR-x64-Recompiler-DX12-Alpha.zip` |
+| Renderer | Native DX9 baseline | Native DX12 with an optional DX9 fallback |
+| Included features | Custom resolutions, borderless window, raw mouse input and free camera in normal gameplay | Shader and PSO startup precompilation, motion-vector diagnostics, and in-game NVIDIA Reflex 1 on supported hardware |
+| Best suited for | Compatibility checks and a baseline for visual comparisons | Testing lighting, shaders, motion vectors, performance and Reflex |
 
-Consulte [os pacotes e checksums](releases/README.md), [o roteiro](ROADMAP.md) e o [aviso de distribuição](LEGAL_NOTICE.md).
+See [the release files and SHA-256 checksums](releases/README.md), [the roadmap](ROADMAP.md), and [distribution terms](LEGAL_NOTICE.md).
 
-## Início rápido
+## Recompile and run
 
-1. Extraia o ZIP inteiro. Abra `MGR_x64_Recompiler.exe` na pasta extraída.
-2. Escolha a instalação do jogo e uma pasta própria de saída. Use pastas diferentes para DX9 e DX12 se for comparar as edições.
-3. Clique em **Recompilar para x64** e depois em **Jogar MGR x64**.
-4. Na primeira abertura do DX12, aguarde o pré-compilador de shaders e PSOs. No menu de gráficos do jogo, **F6**, **R**, **Tab** ou clique alternam o Reflex 1. **Home** ou **Insert** abre o painel de diagnóstico e **F9** muda o modo de visualização.
+1. Extract the entire ZIP using **Extract All**. Keep the bundled directories alongside `MGR_x64_Recompiler.exe`.
+2. Start `MGR_x64_Recompiler.exe`. Use **Auto-Detect Steam** or browse to your game installation. The input must be the folder containing the original executable and `GameData`.
+3. Choose a writable output folder, for example `C:\MGR-x64\DX12`. Confirm ownership in the launcher, then click **Recompile to x64** and wait for the completion message.
+4. Click **Play MGR x64**. The generated `mgr_x64.exe` and its local settings run from the selected output directory. Keep the source installation and its mods separate from the generated build.
+5. With DX12, allow the first startup to finish compiling shaders and PSOs. **Home** or **Insert** opens the diagnostics panel. **F9** cycles motion-vector views. In the game's **Options → Graphics** menu, **F6**, **R**, **Tab**, or a click on the Reflex control cycles the available modes on supported hardware.
+6. To compare the same DX12 package with its DX9 fallback, close the game, set `renderer = dx9` in the output folder's `mgr_x64_paths.ini`, and start it again. Specify **DX9 Vanilla** or **DX12 package with DX9 fallback** in your report.
 
-Os ZIPs portáteis não exigem instalação do Visual Studio. A edição DX12 aceita `renderer = dx9` em `mgr_x64_paths.ini` para comparação. Informe na issue se testou a edição DX9 Vanilla ou o fallback da edição DX12.
+## Report a bug on GitHub
 
-## Capturas da build de desenvolvimento
+1. Reproduce the problem in the generated build. Record the mission, checkpoint, graphics settings and whether it happens on the other renderer.
+2. Open `Bug-Reports/MGR_x64_Bug_Report.exe` in the extracted toolkit. Select the output folder containing the generated `mgr_x64.exe`, rather than the original installation.
+3. Open the generated report under the game's `Bug-Reports` folder. Fill in `Issue.md` and review the report.
+4. Open a new issue using the **DX12 bug** or **Recompiler or DX9 bug** form. Copy in the relevant details and attach each `github-attachment-N.zip`. GitHub supports ZIP attachments in issue comments. [GitHub attachment instructions](https://docs.github.com/en/get-started/writing-on-github/working-with-advanced-formatting/attaching-files)
 
-![Gameplay com HUD e painel de diagnóstico](captures/gameplay.jpg)
+The bundle includes build hashes, selected settings, recorded session events and the available performance, frame, PSO, shader and precompiler diagnostics. [See the reporting guide for the file list.](Bug-Reports/README.md)
 
-Gameplay com HUD e telemetria. Frame de gravação local de 14/12/2026, aos 7 segundos.
+## Screenshots
 
-![Visualização de diagnóstico de vetores de movimento](captures/dx12-motion-vectors.jpg)
+![Game and diagnostic overlay from a local development recording](captures/gameplay.jpg)
 
-Modo de diagnóstico de vetores de movimento do DX12. Frame de gravação local de 14/12/2026, aos 11 segundos.
+Gameplay and diagnostics from a local recording dated 2026-12-14.
 
-## Relatar um bug
+![DX12 diagnostics visualization](captures/dx12-motion-vectors.jpg)
 
-Na edição **DX9**, selecione a pasta de saída no recompilador e clique em **Relatar Bug**. Na edição **DX12**, abra o aplicativo em **Bug-Reports/MGR_x64_Bug_Report.exe** e selecione a pasta de saída da build afetada. O relatório é salvo em `Bug-Reports/` dentro dessa pasta. Revise o relatório, compacte a pasta criada e anexe a uma issue. Para DX12, use o [modelo específico](.github/ISSUE_TEMPLATE/dx12-bug.yml) e informe missão, driver, resolução, opções gráficas e passos para reproduzir.
+DX12 diagnostics view from a local recording dated 2026-12-14.
 
-O [guia de Bug Reports](Bug-Reports/README.md) descreve os arquivos exportados. Envie a pasta de relatório e as capturas relevantes. Mantenha executáveis gerados, arquivos do jogo e saves na sua máquina.
+## Alpha status
 
-## English quick start
-
-Extract the complete ZIP, run `MGR_x64_Recompiler.exe`, select your own PC copy of the game and choose an output folder. Select **Recompile to x64**, then **Play MGR x64**. For DX9 bug reports, use **Bug Report** in the launcher. For DX12, open **Bug-Reports/MGR_x64_Bug_Report.exe**. Select the affected output folder, review the report, and attach it to a GitHub issue along with reproduction steps. Use the DX12 form for graphics issues.
+DX9 is the comparison baseline. DX12 includes the verified R-02 lighting and Raiden face fixes. The Metal Gear RAY TGT-ring fix still needs an in-game check. The full campaign and DLCs remain under validation. See the [roadmap](ROADMAP.md) for the status of future graphics work.
