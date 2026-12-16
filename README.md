@@ -1,7 +1,5 @@
 # Metal Gear Rising · Recompilador x64
 
-> **Distribuição suspensa.** Os pacotes Alpha estão em revisão após um alerta de segurança sobre uma build do recompilador.
-
 **Alpha para Windows x64.** Use sua própria instalação de *Metal Gear Rising: Revengeance*. O recompilador gera a build localmente a partir da sua cópia do jogo. Os pacotes trazem a interface, o runtime e as ferramentas portáteis necessárias.
 
 ## Escolha a edição
@@ -36,10 +34,10 @@ Modo de diagnóstico de vetores de movimento do DX12. Frame de gravação local 
 
 ## Relatar um bug
 
-Selecione no recompilador a pasta de saída da build afetada e clique em **Relatar Bug**. O relatório é salvo em `Bug-Reports/` dentro dessa pasta. Revise o relatório, compacte a pasta criada e anexe a uma issue. Para DX12, use o [modelo específico](.github/ISSUE_TEMPLATE/dx12-bug.yml) e informe missão, driver, resolução, opções gráficas e passos para reproduzir.
+Na edição **DX9**, selecione a pasta de saída no recompilador e clique em **Relatar Bug**. Na edição **DX12**, abra o aplicativo em **Bug-Reports/MGR_x64_Bug_Report.exe** e selecione a pasta de saída da build afetada. O relatório é salvo em `Bug-Reports/` dentro dessa pasta. Revise o relatório, compacte a pasta criada e anexe a uma issue. Para DX12, use o [modelo específico](.github/ISSUE_TEMPLATE/dx12-bug.yml) e informe missão, driver, resolução, opções gráficas e passos para reproduzir.
 
 O [guia de Bug Reports](Bug-Reports/README.md) descreve os arquivos exportados. Envie a pasta de relatório e as capturas relevantes. Mantenha executáveis gerados, arquivos do jogo e saves na sua máquina.
 
 ## English quick start
 
-Extract the complete ZIP, run `MGR_x64_Recompiler.exe`, select your own PC copy of the game and choose an output folder. Select **Recompile to x64**, then **Play MGR x64**. For bug reports, select the affected output folder, click **Bug Report**, review the exported folder and attach it to a GitHub issue along with reproduction steps. Use the DX12 form for graphics issues.
+Extract the complete ZIP, run `MGR_x64_Recompiler.exe`, select your own PC copy of the game and choose an output folder. Select **Recompile to x64**, then **Play MGR x64**. For DX9 bug reports, use **Bug Report** in the launcher. For DX12, open **Bug-Reports/MGR_x64_Bug_Report.exe**. Select the affected output folder, review the report, and attach it to a GitHub issue along with reproduction steps. Use the DX12 form for graphics issues.

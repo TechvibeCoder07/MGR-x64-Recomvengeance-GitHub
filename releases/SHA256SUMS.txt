@@ -1,1 +1,2 @@
-# Nenhum pacote liberado nesta revisão.
+5b9914f1afcb3f0c7f81cc9611f503d645f6a1bc59757ddf20bce8551b991457  MGR-x64-Recompiler-DX9-Alpha.zip
+c005887f7f6a8de3633f67b14cebd80eeaabccf7440520e338ba3a293957622d  MGR-x64-Recompiler-DX12-Alpha.zip

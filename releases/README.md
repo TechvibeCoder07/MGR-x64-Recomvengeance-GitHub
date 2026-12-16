@@ -1,3 +1,8 @@
 # Pacotes Alpha
 
-A distribuição de DX9 Vanilla e DX12 Alpha está suspensa enquanto é investigada uma deteção do Kaspersky no executável recém-compilado. Esta pasta será atualizada após a revisão de segurança.
+| Edição | Arquivo | Bug Report |
+| --- | --- | --- |
+| DX9 Vanilla | [MGR-x64-Recompiler-DX9-Alpha.zip](MGR-x64-Recompiler-DX9-Alpha.zip) | Botão **Relatar Bug** no recompilador. |
+| DX12 Alpha | [MGR-x64-Recompiler-DX12-Alpha.zip](MGR-x64-Recompiler-DX12-Alpha.zip) | Aplicativo **Bug-Reports/MGR_x64_Bug_Report.exe**. |
+
+Os dois ZIPs foram verificados localmente pelo Kaspersky com a proteção ativa. O DX12 usa o launcher da edição anterior e o runtime atualizado. Confira os arquivos em [SHA256SUMS.txt](SHA256SUMS.txt).
