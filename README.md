@@ -1,3 +1,7 @@
+<p align="center">
+  <img src="assets/recomvengeance-banner.svg" width="100%" alt="Metal Gear Rising: Recomvengeance — animated x64 recompiler banner" />
+</p>
+
 # Metal Gear Rising x64 Recompiler
 
 A Windows x64 recompilation toolkit for *Metal Gear Rising: Revengeance*. Supply your own supported PC installation and generate the x64 executable locally. The binary releases contain the toolkit, runtime and configuration profiles.

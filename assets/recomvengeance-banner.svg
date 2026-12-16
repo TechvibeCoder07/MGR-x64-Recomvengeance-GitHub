@@ -1,0 +1,110 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="420" viewBox="0 0 1280 420" role="img" aria-labelledby="title desc">
+<title id="title">Metal Gear Rising: Recomvengeance x64</title>
+<desc id="desc">Unofficial project banner with a stylized Raiden portrait, pulsing red cybernetic eye, blue energy blade, drifting sparks and scanning HUD.</desc>
+<defs>
+ <linearGradient id="bg" x2="1" y2="1"><stop stop-color="#080d16"/><stop offset=".52" stop-color="#0c1624"/><stop offset="1" stop-color="#151d29"/></linearGradient>
+ <radialGradient id="halo"><stop stop-color="#266b9b" stop-opacity=".42"/><stop offset="1" stop-color="#07111d" stop-opacity="0"/></radialGradient>
+ <linearGradient id="metal" x1="0" y1="0" x2=".85" y2="1"><stop stop-color="#b4c8d5"/><stop offset=".22" stop-color="#4f6577"/><stop offset=".46" stop-color="#152433"/><stop offset=".72" stop-color="#627b8c"/><stop offset="1" stop-color="#111924"/></linearGradient>
+ <linearGradient id="darkMetal" x2=".9" y2="1"><stop stop-color="#40586a"/><stop offset=".5" stop-color="#101b27"/><stop offset="1" stop-color="#060b13"/></linearGradient>
+ <linearGradient id="skin" x2=".9" y2="1"><stop stop-color="#f0e3d8"/><stop offset=".48" stop-color="#ae9fa1"/><stop offset="1" stop-color="#4b5263"/></linearGradient>
+ <linearGradient id="hair" x2=".6" y2="1"><stop stop-color="#ffffff"/><stop offset=".36" stop-color="#d5e5eb"/><stop offset=".68" stop-color="#8199b0"/><stop offset="1" stop-color="#34495c"/></linearGradient>
+ <linearGradient id="titleMetal" x1="0" y1="0" x2="0" y2="1"><stop stop-color="#fff"/><stop offset=".5" stop-color="#d3e2ec"/><stop offset="1" stop-color="#8099b0"/></linearGradient>
+ <linearGradient id="accent"><stop stop-color="#5bf0ff"/><stop offset="1" stop-color="#477fff"/></linearGradient>
+ <linearGradient id="blade" x2="1" y2="1"><stop stop-color="#fff"/><stop offset=".35" stop-color="#9af5ff"/><stop offset=".54" stop-color="#3b9cf2"/><stop offset=".7" stop-color="#e4fcff"/><stop offset="1" stop-color="#426c94"/></linearGradient>
+ <linearGradient id="scan" x2="0" y2="1"><stop stop-color="#60ddff" stop-opacity="0"/><stop offset=".52" stop-color="#60ddff" stop-opacity=".16"/><stop offset="1" stop-color="#60ddff" stop-opacity="0"/></linearGradient>
+ <pattern id="grid" width="32" height="32" patternUnits="userSpaceOnUse"><path d="M32 0H0V32" fill="none" stroke="#6cb7e8" stroke-opacity=".09"/></pattern>
+ <pattern id="lines" width="4" height="4" patternUnits="userSpaceOnUse"><path d="M0 0H4" stroke="#b2eaff" stroke-opacity=".05"/></pattern>
+ <filter id="glow" x="-100%" y="-100%" width="300%" height="300%"><feGaussianBlur stdDeviation="5" result="b"/><feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge></filter>
+ <filter id="soft" x="-100%" y="-100%" width="300%" height="300%"><feGaussianBlur stdDeviation="13"/></filter>
+ <clipPath id="frame"><rect x="0" y="0" width="1280" height="420" rx="14"/></clipPath>
+</defs>
+<g clip-path="url(#frame)">
+<rect width="1280" height="420" fill="url(#bg)"/>
+<ellipse cx="1000" cy="205" rx="430" ry="325" fill="url(#halo)"/>
+<rect width="1280" height="420" fill="url(#grid)"/>
+<path d="M790 0 480 420H740L1050 0Z" fill="#75cbfa" opacity=".027"/>
+<path d="M1130 0 815 420H930L1245 0Z" fill="#75cbfa" opacity=".045"/>
+<g fill="none" stroke="#5f93b7" opacity=".28">
+ <circle cx="1000" cy="201" r="166" stroke-dasharray="3 9"/>
+ <circle cx="1000" cy="201" r="190" stroke-dasharray="110 32 8 30"/>
+ <circle cx="1000" cy="201" r="215" stroke-dasharray="2 18"/>
+ <path d="M1000 -16V58M1000 345V438M784 201H835M1165 201H1255"/>
+ <g><animateTransform attributeName="transform" type="rotate" from="0 1000 201" to="360 1000 201" dur="36s" repeatCount="indefinite"/><circle cx="1000" cy="201" r="201" stroke="#73dfff" stroke-width="2" stroke-dasharray="74 1190"/><circle cx="1000" cy="201" r="201" stroke="#73dfff" stroke-dasharray="25 1238" transform="rotate(180 1000 201)"/></g>
+</g>
+<!-- Original vector portrait inspired by Raiden's cyborg design. -->
+<g transform="translate(4 0)">
+ <path d="M786 420 810 365 841 334 891 312 921 286 1000 278 1054 301 1116 316 1179 353 1222 420Z" fill="#080f19" stroke="#52788e" stroke-width="2"/>
+ <path d="M786 420 818 364 872 336 909 342 929 420Z" fill="url(#metal)" stroke="#7195aa" stroke-width="1.4"/>
+ <path d="M800 417 834 370 869 355 899 362 913 420M817 417 845 385 883 373 900 388" fill="none" stroke="#101d2b" stroke-width="7"/>
+ <path d="M1091 320 1151 335 1194 373 1218 420H1056L1061 365Z" fill="url(#metal)" stroke="#7195aa" stroke-width="1.4"/>
+ <path d="M1090 342 1141 351 1170 380 1185 420M1084 365 1126 375 1150 420" fill="none" stroke="#142330" stroke-width="8"/>
+ <path d="M920 293 946 277 1030 279 1064 310 1081 365 1040 420H934L901 362Z" fill="url(#darkMetal)" stroke="#7996a7" stroke-width="2"/>
+ <path d="M937 304 960 317 986 357 1021 318 1050 301 1065 333 1037 386 986 409 935 383 911 333Z" fill="#0a121e" stroke="#526b7a" stroke-width="2"/>
+ <path d="M929 334 946 347 969 387 986 399 1008 388 1031 348 1054 334" fill="none" stroke="#6a879b" stroke-width="4"/>
+ <path d="M947 326 968 344 986 377 1006 344 1028 326" fill="none" stroke="#5dc7ed" stroke-opacity=".65" stroke-width="2"/>
+ <path d="M920 185 922 247 942 293 985 321 1018 309 1058 268 1078 209 1067 134 1022 91 954 110 922 146Z" fill="url(#skin)" stroke="#2b3849" stroke-width="2"/>
+ <path d="M1024 112 1057 136 1076 190 1063 235 1037 266 1018 258 1036 216 1027 184Z" fill="#596273" opacity=".72"/>
+ <path d="M929 171 934 201 959 211 987 197 1012 200 1025 180 1049 175 1067 185 1061 209 1036 215 1020 207 1007 214 980 212 951 223 928 209Z" fill="#121c29" stroke="#465a6b" stroke-width="1.6"/>
+ <path d="M936 181 963 185 982 192 962 196 942 191Z" fill="#768997"/>
+ <path d="M1018 193 1043 185 1058 188 1041 197 1025 198Z" fill="#cf3548"/>
+ <path d="M1024 194 1045 190 1054 190" stroke="#ff5260" stroke-width="3" stroke-linecap="round" filter="url(#glow)"><animate attributeName="opacity" values=".65;1;.65" dur="2.8s" repeatCount="indefinite"/></path>
+ <path d="M1001 211 989 238 1002 243 1014 236" fill="none" stroke="#555463" stroke-width="2.5"/>
+ <path d="M924 219 942 235 957 253 979 264 1002 263 1026 251 1054 222 1055 263 1039 289 1010 313 986 322 957 309 936 289 924 259Z" fill="url(#darkMetal)" stroke="#92a7b5" stroke-width="1.8"/>
+ <path d="M932 244 951 268 971 279 1005 278 1025 267 1048 244 1044 263 1021 290 1001 303 977 302 954 289 937 271Z" fill="url(#metal)" stroke="#152331" stroke-width="2"/>
+ <path d="M956 269 975 275 1005 274 1025 268 1018 280 1003 286 978 286 963 280Z" fill="#090f19"/>
+ <path d="M974 279H1006" stroke="#d1e2e9" stroke-width="2" stroke-dasharray="3 2"/>
+ <path d="M944 282 962 297 986 310 1010 306 1034 286M931 234 935 260M1051 233 1046 262" fill="none" stroke="#bed0dc" stroke-opacity=".6" stroke-width="1.4"/>
+ <path d="M916 160 904 127 919 94 947 70 967 46 1001 62 1033 46 1070 69 1092 102 1086 149 1070 192 1065 147 1047 131 1029 124 1008 145 982 174 959 196 970 158 947 184 931 210 937 167 917 188Z" fill="url(#hair)" stroke="#314658" stroke-width="1.8"/>
+ <path d="M908 130 946 84 967 46 978 72 1017 57 988 96 955 125 931 171 937 139 914 164Z" fill="#edf5f8"/>
+ <path d="M951 83 987 70 1033 46 1024 74 1061 66 1036 93 1006 124 973 166 985 131 956 163 968 133 935 172 952 132 978 108Z" fill="#b9d0dc"/>
+ <path d="M1024 74 1061 66 1080 89 1092 102 1084 150 1070 192 1068 147 1050 123 1030 119 1008 145 1023 115 1053 91Z" fill="#859cad"/>
+ <path d="M925 119 960 81 993 68M937 145 969 106 1009 80M971 158 1008 112 1040 81M1042 104 1071 89 1084 112M1074 139 1078 114" fill="none" stroke="#f8fcff" stroke-opacity=".64" stroke-width="1.5"/>
+ <path d="M912 193 922 185 930 216 925 237 913 222Z" fill="url(#metal)" stroke="#758b9d"/>
+ <path d="M1071 181 1081 190 1076 223 1064 237 1061 220Z" fill="url(#metal)" stroke="#758b9d"/>
+ <path d="M919 200 923 218M1074 200 1070 219" stroke="#5de1fa" stroke-width="2"/>
+</g>
+<!-- High-frequency blade and slowly sweeping energy. -->
+<g>
+ <path d="M1088 420 1265 38 1258 94 1124 420Z" fill="#34bfff" opacity=".3" filter="url(#soft)"/>
+ <path d="M1097 420 1267 36 1261 87 1121 420Z" fill="url(#blade)" stroke="#bdf6ff" stroke-width="1"/>
+ <path d="M1101 420 1267 36" fill="none" stroke="#e3ffff" stroke-width="2" filter="url(#glow)"><animate attributeName="opacity" values=".6;1;.6" dur="3s" repeatCount="indefinite"/></path>
+ <path d="M1090 418 1264 40" fill="none" stroke="#98edff" stroke-width="4" stroke-linecap="round" stroke-dasharray="34 390" filter="url(#glow)"><animate attributeName="stroke-dashoffset" values="424;0" dur="2.6s" repeatCount="indefinite"/></path>
+</g>
+<!-- Animated particles; all decorative, no scripting or external resources. -->
+<g stroke="#77e3ff" stroke-width="2" stroke-linecap="round">
+ <path d="M765 40l5 -9" opacity="0"><animate attributeName="opacity" values="0;.75;0" dur="3s" begin="-0.00s" repeatCount="indefinite"/><animateTransform attributeName="transform" type="translate" from="-18 22" to="21 -25" dur="3s" begin="-0.00s" repeatCount="indefinite"/></path>
+<path d="M862 113l6 -10" opacity="0"><animate attributeName="opacity" values="0;.75;0" dur="4s" begin="-0.47s" repeatCount="indefinite"/><animateTransform attributeName="transform" type="translate" from="-18 22" to="21 -25" dur="4s" begin="-0.47s" repeatCount="indefinite"/></path>
+<path d="M959 186l7 -11" opacity="0"><animate attributeName="opacity" values="0;.75;0" dur="5s" begin="-0.94s" repeatCount="indefinite"/><animateTransform attributeName="transform" type="translate" from="-18 22" to="21 -25" dur="5s" begin="-0.94s" repeatCount="indefinite"/></path>
+<path d="M1056 259l8 -12" opacity="0"><animate attributeName="opacity" values="0;.75;0" dur="6s" begin="-1.41s" repeatCount="indefinite"/><animateTransform attributeName="transform" type="translate" from="-18 22" to="21 -25" dur="6s" begin="-1.41s" repeatCount="indefinite"/></path>
+<path d="M1153 332l9 -13" opacity="0"><animate attributeName="opacity" values="0;.75;0" dur="3s" begin="-1.88s" repeatCount="indefinite"/><animateTransform attributeName="transform" type="translate" from="-18 22" to="21 -25" dur="3s" begin="-1.88s" repeatCount="indefinite"/></path>
+<path d="M765 55l10 -14" opacity="0"><animate attributeName="opacity" values="0;.75;0" dur="4s" begin="-2.35s" repeatCount="indefinite"/><animateTransform attributeName="transform" type="translate" from="-18 22" to="21 -25" dur="4s" begin="-2.35s" repeatCount="indefinite"/></path>
+<path d="M862 128l11 -15" opacity="0"><animate attributeName="opacity" values="0;.75;0" dur="5s" begin="-2.82s" repeatCount="indefinite"/><animateTransform attributeName="transform" type="translate" from="-18 22" to="21 -25" dur="5s" begin="-2.82s" repeatCount="indefinite"/></path>
+<path d="M959 201l12 -16" opacity="0"><animate attributeName="opacity" values="0;.75;0" dur="6s" begin="-3.29s" repeatCount="indefinite"/><animateTransform attributeName="transform" type="translate" from="-18 22" to="21 -25" dur="6s" begin="-3.29s" repeatCount="indefinite"/></path>
+<path d="M1056 274l5 -17" opacity="0"><animate attributeName="opacity" values="0;.75;0" dur="3s" begin="-3.76s" repeatCount="indefinite"/><animateTransform attributeName="transform" type="translate" from="-18 22" to="21 -25" dur="3s" begin="-3.76s" repeatCount="indefinite"/></path>
+<path d="M1153 347l6 -18" opacity="0"><animate attributeName="opacity" values="0;.75;0" dur="4s" begin="-4.23s" repeatCount="indefinite"/><animateTransform attributeName="transform" type="translate" from="-18 22" to="21 -25" dur="4s" begin="-4.23s" repeatCount="indefinite"/></path>
+<path d="M765 70l7 -19" opacity="0"><animate attributeName="opacity" values="0;.75;0" dur="5s" begin="-4.70s" repeatCount="indefinite"/><animateTransform attributeName="transform" type="translate" from="-18 22" to="21 -25" dur="5s" begin="-4.70s" repeatCount="indefinite"/></path>
+<path d="M862 143l8 -20" opacity="0"><animate attributeName="opacity" values="0;.75;0" dur="6s" begin="-5.17s" repeatCount="indefinite"/><animateTransform attributeName="transform" type="translate" from="-18 22" to="21 -25" dur="6s" begin="-5.17s" repeatCount="indefinite"/></path>
+<path d="M959 216l9 -9" opacity="0"><animate attributeName="opacity" values="0;.75;0" dur="3s" begin="-5.64s" repeatCount="indefinite"/><animateTransform attributeName="transform" type="translate" from="-18 22" to="21 -25" dur="3s" begin="-5.64s" repeatCount="indefinite"/></path>
+<path d="M1056 289l10 -10" opacity="0"><animate attributeName="opacity" values="0;.75;0" dur="4s" begin="-6.11s" repeatCount="indefinite"/><animateTransform attributeName="transform" type="translate" from="-18 22" to="21 -25" dur="4s" begin="-6.11s" repeatCount="indefinite"/></path>
+</g>
+<rect width="1280" height="42" y="-42" fill="url(#scan)"><animate attributeName="y" from="-42" to="420" dur="8s" repeatCount="indefinite"/></rect>
+<!-- Text panel, high contrast and intentionally static for readability. -->
+<path d="M0 0H710L786 420H0Z" fill="#080e17" opacity=".47"/>
+<path d="M0 0H39V420H0Z" fill="#080e17" opacity=".55"/>
+<path d="M62 64H90L103 51H260" fill="none" stroke="#64dfff" stroke-width="2" opacity=".85"/>
+<text x="65" y="84" font-family="Consolas,monospace" font-size="13" letter-spacing="3.2" fill="#8ac6e3">UNOFFICIAL RECOMPILATION PROJECT</text>
+<text x="61" y="151" font-family="Arial,Helvetica,sans-serif" font-size="48" font-weight="800" font-style="italic" letter-spacing="1.5" fill="url(#titleMetal)">METAL GEAR RISING</text>
+<text x="60" y="219" font-family="Arial,Helvetica,sans-serif" font-size="61" font-weight="900" font-style="italic" letter-spacing="-2" fill="url(#titleMetal)">RECOMVENGEANCE</text>
+<path d="M63 237H672L691 230" stroke="url(#accent)" stroke-width="2.5" fill="none"/>
+<path d="M63 237H672" stroke="#a8f5ff" stroke-width="2.5" stroke-dasharray="45 610" filter="url(#glow)"><animate attributeName="stroke-dashoffset" values="655;0" dur="4.6s" repeatCount="indefinite"/></path>
+<text x="65" y="286" font-family="Arial,Helvetica,sans-serif" font-size="37" font-weight="bold" letter-spacing="1" fill="#eef9ff">x64 <tspan font-size="25" font-weight="normal" fill="#a8bdd0">RECOMPILER</tspan></text>
+<g font-family="Consolas,monospace" font-size="14" font-weight="bold" letter-spacing=".5">
+ <path d="M65 311H228L239 322V347H65Z" fill="#132637" stroke="#3d7899"/><text x="82" y="334" fill="#c3edff">DX9 / VANILLA</text>
+ <path d="M250 311H410L421 322V347H250Z" fill="#122941" stroke="#4283c0"/><text x="267" y="334" fill="#a3ddff">DX12 / BETA</text>
+ <path d="M432 311H609L620 322V347H432Z" fill="#1a2331" stroke="#546b82"/><text x="449" y="334" fill="#c4d7e5">NATIVE 64-BIT</text>
+</g>
+<text x="65" y="380" font-family="Consolas,monospace" font-size="11" letter-spacing="2.2" fill="#829bad">TECHVIBECODER07  /  RECOMPILATION TOOLKIT</text>
+<g fill="none" stroke="#649ab8" opacity=".55"><path d="M21 53V22H53M1227 22H1259V53M21 367V398H53M1227 398H1259V367"/><path d="M730 389H776L785 380H820" stroke-dasharray="5 3"/></g>
+<rect width="1280" height="420" fill="url(#lines)" pointer-events="none"/>
+<rect x="1" y="1" width="1278" height="418" rx="14" fill="none" stroke="#4b627b" stroke-opacity=".8" stroke-width="2"/>
+</g></svg>
