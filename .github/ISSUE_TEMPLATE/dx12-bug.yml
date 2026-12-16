@@ -1,0 +1,49 @@
+name: Bug na edição DX12
+description: Reporte um problema de renderização, desempenho ou inicialização no DX12
+title: "[DX12] "
+body:
+  - type: input
+    id: build
+    attributes:
+      label: Pacote e build
+      description: Informe o nome do ZIP e o hash do runtime do relatório.
+    validations:
+      required: true
+  - type: input
+    id: setup
+    attributes:
+      label: Windows, GPU e driver
+      placeholder: Windows 11, RTX 3080, driver ...
+    validations:
+      required: true
+  - type: textarea
+    id: reproduce
+    attributes:
+      label: Passos para reproduzir
+      description: Inclua missão, checkpoint, resolução, modo de tela, Reflex e se o cache estava frio.
+    validations:
+      required: true
+  - type: textarea
+    id: outcome
+    attributes:
+      label: Resultado esperado e resultado observado
+    validations:
+      required: true
+  - type: dropdown
+    id: dx9
+    attributes:
+      label: O problema também ocorre no DX9?
+      options:
+        - Não testado
+        - Somente no DX12
+        - Também ocorre no fallback DX9
+        - Também ocorre na edição DX9 Vanilla
+    validations:
+      required: true
+  - type: textarea
+    id: diagnostics
+    attributes:
+      label: Relatório da build e capturas
+      description: Anexe o ZIP revisado da pasta Bug-Reports. Inclua o vídeo ou a captura apenas se ajudar a reproduzir.
+    validations:
+      required: true

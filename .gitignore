@@ -1,0 +1,8 @@
+/releases/*.zip
+/Bug-Reports/*
+!/Bug-Reports/README.md
+/runtime-data/
+/output/
+/src/
+*.dmp
+mgr_x64.exe

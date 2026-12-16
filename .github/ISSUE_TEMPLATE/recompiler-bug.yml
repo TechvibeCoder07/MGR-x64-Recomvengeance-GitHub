@@ -1,0 +1,31 @@
+name: Bug no recompilador ou DX9 Vanilla
+description: Reporte um erro de empacotamento, recompilação, inicialização ou gameplay em DX9
+title: "[Alpha] "
+body:
+  - type: input
+    id: build
+    attributes:
+      label: Pacote, Windows e hardware
+      description: Informe a edição e o nome do ZIP usados.
+    validations:
+      required: true
+  - type: textarea
+    id: reproduce
+    attributes:
+      label: Como reproduzir
+      description: Descreva os passos e a missão ou etapa da recompilação em que ocorreu.
+    validations:
+      required: true
+  - type: textarea
+    id: outcome
+    attributes:
+      label: Resultado esperado e resultado observado
+    validations:
+      required: true
+  - type: textarea
+    id: report
+    attributes:
+      label: Relatório
+      description: Anexe o ZIP revisado da pasta Bug-Reports e a mensagem de erro, se houver.
+    validations:
+      required: true
