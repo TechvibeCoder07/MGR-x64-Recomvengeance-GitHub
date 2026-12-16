@@ -1,4 +1,5 @@
 <p align="center">
+  <img src="assets/recomvengeance-title.svg" width="800" alt="Metal Gear Rising — Recomvengeance x64 Recompiler | DX9 Vanilla | DX12 Beta | Native 64-bit" /><br />
   <img src="assets/raiden-banner-hd.webp" width="800" alt="Raiden — Metal Gear Rising: Revengeance animated wallpaper" />
 </p>
 
@@ -61,3 +62,6 @@ DX9 1.0 is the stable release channel and comparison baseline. DX12 0.5 is a bet
   <img src="assets/long-live-raiden.svg" width="650" alt="LONG LIVE RAIDEN" />
 </p>
 
+<p align="center">
+  <img src="assets/raiden-footer.gif" width="640" alt="Raiden tribute — animated closing scene" />
+</p>
