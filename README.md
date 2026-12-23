@@ -46,8 +46,6 @@ The bundle includes build hashes, selected settings, recorded session events and
 
 ## Screenshots
 
-![Game and diagnostic overlay from a local development recording](captures/gameplay.jpg)
-
 Gameplay and diagnostics from a local recording dated 2026-12-14.
 
 ![DX12 diagnostics visualization](captures/dx12-motion-vectors.jpg)
