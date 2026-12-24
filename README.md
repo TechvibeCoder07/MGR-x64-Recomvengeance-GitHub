@@ -52,7 +52,6 @@ Gameplay and diagnostics from a local recording dated 2026-12-14.
 
 ![DX12 diagnostics visualization](captures/dx12-motion-vectors.jpg)
 
-DX12 diagnostics view from a local recording dated 2026-12-14.
 
 ## Release status
 
