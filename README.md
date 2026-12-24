@@ -56,11 +56,11 @@ DX12 newest update 0.6 beta screenshots date from 2026-12-24.
 
 ![Multiple View](captures/multiple_view.png)
 
-![Motion Vector Arrows](captures/mv_arrows.png)
+![Motion Vector Arrows](captures/)
 
 ![Optical Flow](captures/optical_flow.png)
 
-![Reactive Mask](captures/reactive_mask.png)
+![Reactive Mask](captures/)
 
 
 Gameplay and diagnostics from a local recording dated 2026-12-14.
