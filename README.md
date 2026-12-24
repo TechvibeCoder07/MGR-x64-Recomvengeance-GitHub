@@ -45,7 +45,7 @@ See [the release files and SHA-256 checksums](releases/README.md), [the roadmap]
 The bundle includes build hashes, selected settings, recorded session events and the available performance, frame, PSO, shader and precompiler diagnostics. [See the reporting guide for the file list.](Bug-Reports/README.md)
 
 ## Screenshots
-![DX12 Live game screnshots](<img width="3413" height="1920" alt="01" src="https://github.com/user-attachments/assets/bdac3371-8691-40b6-9881-c1b4a11c6e20" />)(
+![DX12 Live game screnshots](depth_buffer.png)(dx12-motion-vectors.jpg)(
 
 
 Gameplay and diagnostics from a local recording dated 2026-12-14.
