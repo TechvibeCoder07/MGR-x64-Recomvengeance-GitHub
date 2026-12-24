@@ -46,6 +46,8 @@ The bundle includes build hashes, selected settings, recorded session events and
 
 ## Screenshots
 DX12 newest update 0.6 beta screenshots date from 2026-12-24.
+![framegen](captures/framegen.png)
+
 ![Depth Buffer](captures/depth_buffer.png)
 
 ![DX12 Motion Vectors](captures/dx12-motion-vectors.jpg)
