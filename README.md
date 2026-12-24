@@ -45,7 +45,22 @@ See [the release files and SHA-256 checksums](releases/README.md), [the roadmap]
 The bundle includes build hashes, selected settings, recorded session events and the available performance, frame, PSO, shader and precompiler diagnostics. [See the reporting guide for the file list.](Bug-Reports/README.md)
 
 ## Screenshots
-![DX12 Live game screnshots](depth_buffer.png)(dx12-motion-vectors.jpg)(
+DX12 newest update 0.6 beta screenshots date from 2026-12-24.
+![Depth Buffer](captures/depth_buffer.png)
+
+![DX12 Motion Vectors](captures/dx12-motion-vectors.jpg)
+
+![Gameplay](captures/gameplay.jpg)
+
+![Gameplay R-01](captures/gameplay_R-01.png)
+
+![Multiple View](captures/multiple_view.png)
+
+![Motion Vector Arrows](captures/mv_arrows.png)
+
+![Optical Flow](captures/optical_flow.png)
+
+![Reactive Mask](captures/reactive_mask.png)
 
 
 Gameplay and diagnostics from a local recording dated 2026-12-14.
